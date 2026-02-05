@@ -146,7 +146,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👤 Author
 
 **GM0RI Framework**
-- GitHub: [@YourUsername](https://github.com/YourUsername)
+- GitHub: [@nikegordon](https://github.com/YourUsername)
 
 ## 🙏 Acknowledgments
 
